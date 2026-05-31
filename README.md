@@ -1,2 +1,2 @@
 # A-Minewsweeper-program
-Simple program
+Simple form of minesweeper in c#.
